@@ -3,8 +3,8 @@
 Entry for the make.fun bounty [The Funniest One-Line Excuse Your Elevator Gave for Stopping Between Floors](https://make.fun/c/u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83).
 
 ![make.fun](https://make.fun/badge/u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83.svg)
-![rank](https://make.fun/badge/funtoons/elevator-excuse-20261223-v1/rank.svg)
-![reward](https://make.fun/badge/funtoons/elevator-excuse-20261223-v1/reward.svg)
+![rank](https://make.fun/badge/u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83/funtoons/elevator-excuse-20261223-v1/rank.svg)
+![reward](https://make.fun/badge/u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83/funtoons/elevator-excuse-20261223-v1/reward.svg)
 
 ## The line
 
